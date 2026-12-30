@@ -1,0 +1,9 @@
+/* Correcciones 30-12-2026 */
+/* Indice de la ficha: el menu movil global (nav) lo dejaba flotando sobre el titulo */
+.pro-section-nav{position:static!important;inset:auto!important;display:flex!important;flex-direction:row!important;flex-wrap:wrap;gap:8px;width:auto!important;max-height:none!important;padding:0 0 16px!important;margin:0 0 22px;background:none!important;border:0;border-bottom:1px solid #dfe8e3;border-radius:0!important;box-shadow:none!important;transform:none!important;opacity:1!important;visibility:visible!important}
+.pro-section-nav a{width:auto!important;min-height:44px;display:inline-flex!important;align-items:center}
+/* Textos blancos sobre portada clara */
+.pro-guide-hero .wrap>p{color:#29453b!important;text-shadow:none!important}
+.pro-guide-hero .pro-editorial-badge{color:#29453b!important}
+.pro-guide-hero .pro-hero-actions .secondary{color:#123d32!important;background:#fff!important;border-color:#123d32!important}
+@media(max-width:760px){.pro-guide-hero:before{background:linear-gradient(180deg,rgba(244,249,246,.94),rgba(244,249,246,.86))!important}}
