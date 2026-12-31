@@ -191,7 +191,7 @@ const IG='<a href="https://instagram.com/tuorigen.cl" target="_blank" rel="noope
 const FAQ=[
 [/\b(where|what|how|best|places|visit|travel|onde|melhor|quero|viagem)\b/,()=>'For now I only answer in <b>Spanish</b>, but you can try a place name, such as “Chiloé” or “Torres del Paine”.'],
 [/\b(emergencia|accidente|me perdi|perdido|rescate|herido|auxilio)\b/,()=>'<b>Si es una emergencia, llama ahora:</b><br>131 Ambulancia · 132 Bomberos · 133 Carabineros<br>137 Rescate marítimo · 130 Incendios forestales (CONAF)'],
-[/\bpasaporte\b(?!.*\b(isla|rapa|pais|extranj|entrar)\b)/,()=>'El <b>Pasaporte ORIGEN</b> llegará próximamente: servirá para registrar los lugares que visitas y convertir cada viaje en un sello.'],
+[/\bpasaporte\b(?!.*\b(isla|rapa|pais|extranj|entrar)\b)/,()=>'El <b>Pasaporte ORIGEN</b> no está disponible por ahora. Puedes guardar lugares en <a href="#/favoritos"><b>Favoritos</b></a> y armar tu ruta en <a href="#/mi-viaje"><b>Mi Viaje</b></a>.'],
 [/\b(tour|tours|excursion guiada|paquete|paquetes|agencia)\b/,()=>'Por ahora ORIGEN <b>no vende tours</b>. Puedo ayudarte a elegir el destino, armar la ruta y encontrar servicios. Las novedades se anuncian en '+IG+'.'+chips('Recomiéndame algo','4 días en Los Lagos')],
 [/\b(tienda|polera|poleras|stickers|merch|venden|gorro|gorros)\b/,()=>'La <b>tienda ORIGEN</b> está en preparación. Avisaremos en '+IG+' cuando abra.'],
 [/\b(whatsapp|wsp|telefono|numero|correo|email|mail|contacto|contactar|contactarlos|sugerencia|reclamo)\b/,()=>'Puedes escribir a '+ML+' o por Instagram a '+IG+'. Por ahora no tenemos WhatsApp.'],
