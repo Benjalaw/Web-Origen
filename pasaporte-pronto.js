@@ -1,6 +1,12 @@
 /* Pasaporte ORIGEN en modo "Próximamente".
    Para activarlo: en index.html cambia pasaporte-pronto.js por pasaporte.js */
 (()=>{
+/* Oculto por completo si ORIGEN_OPCIONES.pasaporte es false (index.html) */
+if(window.ORIGEN_OPCIONES?.pasaporte===false){
+ const s=document.createElement('style');s.textContent='.visited-btn,a[href^="#/pasaporte"]{display:none!important}';document.head.append(s);
+ const salir=()=>{if(location.hash.startsWith('#/pasaporte'))location.replace('#/')};
+ addEventListener('hashchange',salir);salir();return;
+}
 const T={
  es:['Próximamente','Pasaporte ORIGEN','Estamos preparando un pasaporte para registrar los lugares que visitas y convertir cada viaje en un sello.','Mientras tanto, explora Chile y arma tu próxima ruta.','Explorar destinos','Armar mi viaje'],
  en:['Coming soon','ORIGEN Passport','We are preparing a passport to record the places you visit and turn every trip into a stamp.','In the meantime, explore Chile and plan your next route.','Explore destinations','Plan my trip'],
