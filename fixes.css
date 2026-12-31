@@ -13,3 +13,6 @@
 .brand-logo span{font-size:1.2rem;font-weight:800;letter-spacing:.16em;color:#0f2742}
 .footer-logo{width:96px!important;height:96px!important;padding:8px!important}
 @media(max-width:600px){.brand-logo,.brand-logo:hover{height:58px!important}.brand-logo img{width:56px!important;height:56px!important}.brand-logo span{font-size:1.05rem}}
+/* Icono de Instagram (Simple Icons) */
+.ig::before{inset:10px;background-image:url("https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/instagram.svg")}
+@media(max-width:850px){.ig::before{inset:13px}}
