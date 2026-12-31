@@ -7,3 +7,9 @@
 .pro-guide-hero .pro-editorial-badge{color:#29453b!important}
 .pro-guide-hero .pro-hero-actions .secondary{color:#123d32!important;background:#fff!important;border-color:#123d32!important}
 @media(max-width:760px){.pro-guide-hero:before{background:linear-gradient(180deg,rgba(244,249,246,.94),rgba(244,249,246,.86))!important}}
+/* Logo ORIGEN */
+.brand-logo,.brand-logo:hover{min-width:0!important;height:68px!important;gap:10px;overflow:visible;text-decoration:none}
+.brand-logo img{width:66px!important;height:66px!important;object-fit:contain;transform:none!important}
+.brand-logo span{font-size:1.2rem;font-weight:800;letter-spacing:.16em;color:#0f2742}
+.footer-logo{width:96px!important;height:96px!important;padding:8px!important}
+@media(max-width:600px){.brand-logo,.brand-logo:hover{height:58px!important}.brand-logo img{width:56px!important;height:56px!important}.brand-logo span{font-size:1.05rem}}
