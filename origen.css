@@ -517,3 +517,47 @@ body .hero-ctrl button{background:#202b3db3}
 .suite-card,.auth-side,.services-filter,.info-card,.official-card,.near-card,.today-card{border:2px solid var(--marino);border-radius:18px;box-shadow:5px 5px 0 var(--marino)}
 .section.soft .eyebrow{color:#573605}.pro-section-index{color:var(--ocre);border-color:var(--hoja)}
 .compact-toolbar{border:2px solid var(--marino);border-radius:18px;box-shadow:5px 5px 0 var(--marino)}.auth-side{background:var(--papel)}
+/* ===== Orden y letra: titulos manuscritos, textos en Nunito, mismos espacios en todo el sitio ===== */
+@font-face{font-family:"Caveat Brush";src:url("https://cdn.jsdelivr.net/npm/@fontsource/caveat-brush@6.0.1/files/caveat-brush-latin-400-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Nunito";src:url("https://cdn.jsdelivr.net/npm/@fontsource-variable/nunito@6.0.2/files/nunito-latin-wght-normal.woff2") format("woff2");font-weight:200 1000;font-display:swap}
+body{font-family:Nunito,system-ui,sans-serif}
+#app h1,#app h2{font-family:"Caveat Brush",Nunito,cursive;font-weight:400;letter-spacing:0;line-height:1.02;text-wrap:balance}
+#app h1{font-size:clamp(3rem,6vw,5.2rem);margin:18px 0 0}
+#app h2{font-size:clamp(2.3rem,3.7vw,3.3rem)}
+#app .future-hero h1{font-size:clamp(3.4rem,6.6vw,6rem);margin:20px 0}
+#app :is(.planner-panel,.auth-card,.auth-side,.panel,.suite-panel,.finder-box,.pro-intro-card,.tips-box,.pro-tips-box) h2{font-size:clamp(1.9rem,2.5vw,2.3rem)}
+#app .quick-finder h2{font-size:clamp(2rem,3vw,2.6rem)}
+#app .pro-intro-card h2{font-family:inherit;font-weight:800;font-size:1.3rem;line-height:1.4}
+/* Espacios */
+#app .section{padding:72px 0}
+#app .pagehero{padding-top:56px}
+#app .pagehero+.section{padding-top:52px}
+#app .pagehero p{margin:16px 0 0;max-width:680px}
+#app .section>.wrap>h2{margin:16px 0 10px}
+#app .section>.wrap>h2+p{margin:0 0 30px;max-width:620px}
+#app .chile-intro{padding:76px 0}
+/* Portada mas limpia */
+.hero-note,.hero-visual::before,.hero-visual::after{display:none}
+#app .hero-visual{padding:0 8px 8px 0}
+#app .future-hero .art{border:3px solid #fffaf0;border-radius:22px;box-shadow:8px 8px 0 var(--mostaza)}
+.chile-shot{border:2px solid var(--marino);border-radius:18px}
+.chile-pill-row span{background:#dfe0b9;border:1px solid var(--hoja);border-radius:99px;color:#3f4921}
+/* Tarjetas parejas */
+#app .grid{gap:26px;align-items:stretch}
+#app .grid>.card{display:flex;flex-direction:column;height:100%}
+#app .card-media{height:210px;flex:none;border-bottom:2px solid var(--marino)}
+#app .card-body{display:flex;flex-direction:column;flex:1;padding:22px}
+#app .card-body>*{margin:0 0 10px}
+#app .card h3{font-size:1.25rem;font-weight:800;letter-spacing:0;line-height:1.25}
+#app .card p{line-height:1.6}
+#app .card .go{margin:auto 0 0;padding-top:8px}
+@media(min-width:900px){#app .grid:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,1fr)}#app .grid:has(>:nth-child(5):last-child)>*{grid-column:span 2}#app .grid:has(>:nth-child(5):last-child)>:nth-child(-n+2){grid-column:span 3}}
+/* Filtros siempre en su caja */
+#app .toolbar{display:grid;grid-template-columns:1.5fr 1fr 1.1fr 1.3fr;gap:12px;margin:0 0 18px;padding:16px;background:var(--papel);border:2px solid var(--marino);border-radius:18px;box-shadow:5px 5px 0 var(--marino)}
+#app .toolbar :is(input,select){width:100%;min-width:0;min-height:46px;background:#fff;font:inherit;font-size:.9rem}
+@media(max-width:850px){#app .section,#app .chile-intro{padding:48px 0}#app .pagehero{padding-top:34px}#app .pagehero+.section{padding-top:34px}#app .grid{gap:22px}#app .toolbar{grid-template-columns:1fr 1fr}#app .toolbar input{grid-column:1/-1}#app .toolbar select:last-child{grid-column:1/-1}#app .future-hero .art{box-shadow:6px 6px 0 var(--mostaza)}}
+/* Detalles */
+#app .legal h2{font-family:inherit;font-weight:800;font-size:1.3rem;line-height:1.3;margin:30px 0 8px}
+#app .section>.wrap>h2+div{margin-top:28px}
+#app .future-hero .art-label b{font-family:"Caveat Brush",Nunito,cursive;font-weight:400;font-size:1.9rem;line-height:1.1;max-width:none}
+@media(min-width:900px){#app .suite-grid{display:flex;flex-wrap:wrap}#app .suite-grid>*{flex:1 1 calc(25% - 20px);min-width:240px}}
